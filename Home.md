@@ -5,3 +5,4 @@ Click through the pages on the right -------------->
 1. [Azure](Azure)
 2. [Security](Security)
 3. [Compliance](Compliance)
+4. [Windows Virtual Desktop](WVD)
