@@ -1,4 +1,4 @@
-# Windows Virtual Desktop
+# Windows Virtual Desktop and VDI
 
 ## List of lists
 
@@ -6,7 +6,33 @@
 
 ## MSIX / App Attach
 
-[MSIX Hero](https://msixhero.net/documentation/) - Manage MSIX packages
+* [Practical guide to FSLogix Containers](https://stealthpuppy.com/fslogix-containers-capacity/)
+* [MSIX Hero](https://msixhero.net/documentation/) - Manage MSIX packages
+* [MSIX AppAttach: Adding applications (Youtube, Stefan Georgiev)](https://www.youtube.com/watch?v=aFqh4a3Bss0)
+* [MSIX AppAttach: Installing certificates (Youtube, Stefan Georgiev)](https://www.youtube.com/watch?v=fHP9RmaKiDM)
+* [CIMUTIL](https://github.com/RMITBLOG/MSIX_APP_ATTACH) - Mount/Dismount pre-packaged .cim files. Requires [registration key](https://ryanmangansitblog.com/cimutil-key-registration/)
+  
+### 3rd party software
+
+* [appCure: Application capture](https://www.appcure.io/) - Can create MSIX packages without installation media.
+* [MSIX to VDM Solution](https://www.appattach.co.uk/) - Create WVD App Attach disks, extract certificates, convert App-V to MSIX.
+
+## Storage / FSLogix
+
+* [FSLogix IOPS Sizer](https://github.com/RMITBLOG/FSLogix)
+* [FSLogix Profile Containers Redirections script](https://github.com/aaronparker/FSLogix/tree/main/Redirections) - PowerShell script to generate a list of folder redirections in XML format. This repo includes a suggested list of redirections (caches and temp files for common applications).
+* [DistributeContainerShares.ps1](https://github.com/JamesKindon/Citrix/blob/master/FSLogix/DistributeContainerShares.ps1) - Sets the order of *FSLogix Share Locations* by available space to distribute file share assignments to users more evenly.
+
+### FSLogix maintenance
+
+* [FSLogix Shrink Disk(Jim Moyle)](https://github.com/FSLogix/Invoke-FslShrinkDisk) - Used on dynamically expanding disks. PowerShell
+* [FSLogix Profile Compacting Tool](http://www.citrixirc.com/?p=1052) - GUI tool (.NET 4.5) for compacting dynamically expanding disks.
+* [FSLogix Container Size User Warning](https://github.com/Mohrpheus78/FSLogix) - PowerShell script that can be run on logon to warn users that their profile size is near its limit.
+* [FSLogix File Stats(Get-FileStats.ps1)](https://github.com/aaronparker/FSLogix/tree/main/Stats) - Reports FSLogix container usage, owner, last accessed, and size.
+
+## Settings / Best Practices
+
+* [RDP Settings explained (WVDLogix.net)](https://wvdlogix.net/wvd-rdp-properties-explained)
 
 ## WVD Enablement Learning Resources
 
@@ -50,3 +76,7 @@ These options are listed in order from most preferred to least preferred when MC
 | [Shadow User Sessions](https://xenithit.blogspot.com/2020/06/how-to-shadow-across-multiple-host_22.html) | How to shadow user sessions|
 | [Enabling Teams (Microsoft Docs)](https://docs.microsoft.com/azure/virtual-desktop/teams-on-wvd) | Enable Microsoft Teams (Official)|
 | [Enabling Teams (Community tool)](https://ryanmangansitblog.com/2020/08/07/configuring-microsoft-teams-for-windows-virtual-desktop-wvd/) | Tool to enable Microsoft Teams (Community)|
+
+## Other VDI resources
+
+* [Linux Virtual Desktops on Azure](https://docs.microsoft.com/azure/architecture/example-scenario/infrastructure/linux-vdi-citrix)
