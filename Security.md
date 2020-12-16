@@ -9,6 +9,10 @@
 
 Azure Active Directory can be a big topic and things here apply to M365 as well so it's split out.
 
+## Operational
+
+* [Manage emergency access accounts](https://docs.microsoft.com/azure/active-directory/roles/security-emergency-access) - a.k.a "break glass" accounts
+
 ## Conditional Access
 
 Here are some recommended set of Conditional Access policies that can be used in greenfield deployments:

@@ -19,6 +19,7 @@
 
 ## Storage / FSLogix
 
+* [Create profile containers (Azure NetApp Files)](https://docs.microsoft.com/azure/virtual-desktop/create-fslogix-profile-container)
 * [FSLogix IOPS Sizer](https://github.com/RMITBLOG/FSLogix)
 * [FSLogix Profile Containers Redirections script](https://github.com/aaronparker/FSLogix/tree/main/Redirections) - PowerShell script to generate a list of folder redirections in XML format. This repo includes a suggested list of redirections (caches and temp files for common applications).
 * [DistributeContainerShares.ps1](https://github.com/JamesKindon/Citrix/blob/master/FSLogix/DistributeContainerShares.ps1) - Sets the order of *FSLogix Share Locations* by available space to distribute file share assignments to users more evenly.
