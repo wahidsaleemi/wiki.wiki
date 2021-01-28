@@ -13,3 +13,7 @@
 
 * [MSDocs: Azure Policy Samples](https://docs.microsoft.com/azure/governance/policy/samples/)
 * [GitHub: Policy Compliance Evaluator](https://github.com/prchanda/pce) - Command line tool that triggers Azure Policy evaluation on-demand.
+
+## Azure Networking
+
+* [Github: PrivateLink On-Prem Integration](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#4-on-premises-dns-integration)

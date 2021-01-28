@@ -49,7 +49,7 @@ Optimizations should be run after all other software has been installed and afte
 - [MSIX AppAttach: Adding applications (Youtube, Stefan Georgiev)](https://www.youtube.com/watch?v=aFqh4a3Bss0)
 - [MSIX AppAttach: Installing certificates (Youtube, Stefan Georgiev)](https://www.youtube.com/watch?v=fHP9RmaKiDM)
 - [CIMUTIL](https://github.com/RMITBLOG/MSIX_APP_ATTACH) - Mount/Dismount pre-packaged .cim files. Requires [registration key](https://ryanmangansitblog.com/cimutil-key-registration/)
-  
+
 ### 3rd party software
 
 - [appCure: Application capture](https://www.appcure.io/) - Can create MSIX packages without installation media.
@@ -69,6 +69,10 @@ Optimizations should be run after all other software has been installed and afte
 - [FSLogix Container Size User Warning](https://github.com/Mohrpheus78/FSLogix) - PowerShell script that can be run on logon to warn users that their profile size is near its limit.
 - [FSLogix File Stats(Get-FileStats.ps1)](https://github.com/aaronparker/FSLogix/tree/main/Stats) - Reports FSLogix container usage, owner, last accessed, and size.
 
+## Extensions
+
+- [Universal Print (preview)](https://aka.ms/up_trynow)
+
 ## Settings / Best Practices
 
 - [RDP Settings explained (WVDLogix.net)](https://wvdlogix.net/wvd-rdp-properties-explained)
@@ -81,6 +85,7 @@ Optimizations should be run after all other software has been installed and afte
 | [Set drain mode via PowerShell](https://www.nielskok.tech/windows-virtual-desktop/wvd-set-drain-mode-powershell/) | Set drain mode blog post by Niels Kok |
 | [Connection Experience Indicator](https://bramwolfs.com/2020/03/11/connection-experience-indicator-for-rds-wvd/) | Tool to inform users of their experience on Remote Desktops|
 | [Script: Reboot 'Need Assistance' Hosts](https://blog.nicholasrogoff.com/2020/09/14/reboot-all-the-vms-in-a-windows-virtual-desktop-host-pool-safely/) | PowerShell Script to safely reboot Session Hosts which 'Need Assistance.'|
+| [Automation: WVD VM Control](https://xenithit.blogspot.com/2020/08/how-to-power-on-your-windows-virtual.html) | [Solution](https://github.com/3tallah/DOCs/tree/master/Azure/WindowsVirtualDesktop/WVDVMControl) that uses PowerApp and Flow to start or stop VM. |
 | [Shadow User Sessions](https://xenithit.blogspot.com/2020/06/how-to-shadow-across-multiple-host_22.html) | How to shadow user sessions|
 | [Enabling Teams (Microsoft Docs)](https://docs.microsoft.com/azure/virtual-desktop/teams-on-wvd) | Enable Microsoft Teams (Official)|
 | [Enabling Teams (Community tool)](https://ryanmangansitblog.com/2020/08/07/configuring-microsoft-teams-for-windows-virtual-desktop-wvd/) | Tool to enable Microsoft Teams (Community)|
