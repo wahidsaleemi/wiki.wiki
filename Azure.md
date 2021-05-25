@@ -3,11 +3,12 @@
 ## Resource Manager
 
 * [Bicep Playground](https://bicepdemo.z22.web.core.windows.net/) - Bicep is an ARM DSL, use this site to see how bicep code impacts the ARM template
+* [KQL Resources](https://www.cloudsma.com/kql-resources/) - From [@scautomation](http://twitter.com/scautomation), Azure Resource Graph and other KQL
 
 ## Azure Visualizers
 
 * [AzViz](https://github.com/PrateekKumarSingh/AzViz): PowerShell module that generates network topology.
-* [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting): Azure Governance visualizer (Powershell) that outputs markdown, csv, and html.
+* [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting): Azure Governance visualizer (PowerShell) that outputs markdown, csv, and html.
 
 ## Azure Policy / Governance
 
@@ -17,3 +18,10 @@
 ## Azure Networking
 
 * [Github: PrivateLink On-Prem Integration](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#4-on-premises-dns-integration)
+* [Am I on ExpressRoute](https://amiusingexpressroute.azurewebsites.net/)
+* [Subnet Calculator](https://subnetcalc.z21.web.core.windows.net/) - Create subnets visually.
+
+## Azure Virtual Machines
+
+* [VM Size Chooser](https://www.vmoptimizer.com/#/Chooser)
+
