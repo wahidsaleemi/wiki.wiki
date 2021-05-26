@@ -4,6 +4,11 @@
 
 [Bart Roels GitHub](https://github.com/BartRoels/WVD/) - List of WVD learning resources and on-demand sessions.
 
+## WVD Getting Started
+
+- [WVD Adoption Scenario](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/wvd/) - Considerations and recommendations for WVD which are aligned to Enterprise-scale landing zones (from the Cloud Adoption Framework)
+- [WVD Solution Factory](https://github.com/Azure/WVD_CAF_SolutionFactory) - List of tasks to enable WVD which is aligned to the Cloud Adoption Framework.
+
 ## WVD Enablement Learning Resources
 
 The following table contains links to learning resources.

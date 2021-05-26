@@ -1,5 +1,7 @@
 # Azure
 
+[Azure Service Notes](https://www.azurenotes.tech/) - View Azure service updates, new features, updated documentation.
+
 ## Resource Manager
 
 * [Bicep Playground](https://bicepdemo.z22.web.core.windows.net/) - Bicep is an ARM DSL, use this site to see how bicep code impacts the ARM template
