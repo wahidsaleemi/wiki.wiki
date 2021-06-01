@@ -10,7 +10,8 @@
 - [WVD Solution Factory](https://github.com/Azure/WVD_CAF_SolutionFactory) - List of tasks to enable WVD which is aligned to the Cloud Adoption Framework.
 
 ## WVD Enablement Learning Resources
-
+<details>
+<summary>Click to expand</summary>
 The following table contains links to learning resources.
 
 | Content                                                      | Description                            |
