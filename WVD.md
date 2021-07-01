@@ -6,10 +6,12 @@
 
 ## WVD Getting Started
 
-- [WVD Adoption Scenario](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/wvd/) - Considerations and recommendations for WVD which are aligned to Enterprise-scale landing zones (from the Cloud Adoption Framework)
+- [WVD Adoption Scenario](https://docs.microsoft.com/azure/cloud-adoption-framework/scenarios/wvd/) - Considerations and recommendations for WVD which are aligned to Enterprise-scale landing zones (from the Cloud Adoption Framework)
 - [WVD Solution Factory](https://github.com/Azure/WVD_CAF_SolutionFactory) - List of tasks to enable WVD which is aligned to the Cloud Adoption Framework.
+- [FastTrack for Azure WVD Delivery](https://github.com/Azure/fta-deliveryhowto/blob/master/articles/WVD/wvd.md) - For companies who have Microsoft's FastTrack for Azure benefit.
 
 ## WVD Enablement Learning Resources
+
 <details>
 <summary>Click to expand</summary>
 The following table contains links to learning resources.
@@ -20,7 +22,7 @@ The following table contains links to learning resources.
 | [Windows Virtual Desktop Learning Path - Public](https://docs.microsoft.com/learn/paths/m365-wvd/) | WVD Learning Path                      |
 | [Windows Virtual Desktop (Microsoft Cloud Workshop)](https://github.com/dwnatwick/MCW-Windows-Virtual-Desktop) | Microsoft Cloud Workshop hands-on labs |
 | [Azure Academy (WVD Playlist)](https://aka.ms/AzureAcademy-WVD) | Azure Academy WVD Playlist             |
-
+</details>
 ## WVD Management
 
 The following table shows partner solutions that can help manage WVD deployments. These solutions can help bridge the gaps between WVD native deployments and Citrix/VMware.
