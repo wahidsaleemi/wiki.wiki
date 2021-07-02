@@ -10,7 +10,7 @@
 ## Azure Visualizers
 
 * [AzViz](https://github.com/PrateekKumarSingh/AzViz): PowerShell module that generates network topology.
-* [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting): Azure Governance visualizer (PowerShell) that outputs markdown, csv, and html.
+* [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting): Azure Governance visualizer (PowerShell) that outputs markdown, csv, and html. You can publish the report to Azure DevOps Wiki and then track changes over time using the Wiki changelog.
 * [AzAdvertizer](https://www.azadvertizer.net/index.html): Keep up with the pace of Azure Governance capabilities and changes.
 * [Azure Workbench:](https://github.com/weixian-zhang/Azure-Workbench) Create diagrams and .bicep templates visually.
 

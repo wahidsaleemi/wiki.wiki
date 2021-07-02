@@ -81,10 +81,11 @@ Optimizations should be run after all other software has been installed and afte
 
 - [Universal Print (preview)](https://aka.ms/up_trynow)
 
-## Settings / Best Practices
+## Settings / Best Practices / Tips
 
 - [RDP Settings explained (WVDLogix.net)](https://wvdlogix.net/wvd-rdp-properties-explained)
 - [Using OneDrive with RemoteApp](https://www.robinhobo.com/how-to-start-onedrive-and-automatically-sign-in-when-using-a-remoteapp-in-windows-virtual-desktop-wvd/)
+- [Prevent Google redirection](https://pedholtlab.com/how-to-prevent-google-redirect-in-azure-virtual-desktop/) - Google redirects based on the region the VM is hosted which may not always match where the user is coming from.
 
 ## Additional Resources
 

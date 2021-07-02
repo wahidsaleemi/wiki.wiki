@@ -5,6 +5,7 @@ This is a collection of links and resources, organized by category, with informa
 Click through the pages on the right -------------->
 
 1. [Azure](Azure)
-2. [Security](Security)
-3. [Compliance](Compliance)
-4. [Windows Virtual Desktop](WVD)
+1. [DevOps](DevOps)
+1. [Security](Security)
+1. [Compliance](Compliance)
+1. [Windows Virtual Desktop](WVD)
